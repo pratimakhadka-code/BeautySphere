@@ -1,0 +1,722 @@
+[
+  {
+    "name": "LAKME Sun Expert SPF 50 PA+++ Ultra Matte Lotion - 50ml (IN)",
+    "category_id": 1,
+    "description": "LAKME Sun Expert SPF 50 PA+++ Ultra Matte Lotion - 50ml (IN) imported from ForeverYNG.",
+    "price": 295.0,
+    "image": "lakme_sun_expert_spf_50_pa_ultra_matte_lotion_50ml_in.jpg",
+    "stock": 10,
+    "slug": "lakme-sun-expert-spf-50-pa-ultra-matte-lotion-50ml-in"
+  },
+  {
+    "name": "Pilgrim 3% Redensyl & 4% Anagain Advanced Hair Growth Serum - 50ml",
+    "category_id": 1,
+    "description": "Pilgrim 3% Redensyl & 4% Anagain Advanced Hair Growth Serum - 50ml imported from ForeverYNG.",
+    "price": 1217.0,
+    "image": "pilgrim_3_redensyl_4_anagain_advanced_hair_growth_serum_50ml.jpg",
+    "stock": 4,
+    "slug": "pilgrim-3-redensyl-4-anagain-advanced-hair-growth-serum-50ml"
+  },
+  {
+    "name": "LAKME Sun Expert SPF 50 PA+++ Ultra Matte Lotion - 100ml (IN)",
+    "category_id": 1,
+    "description": "LAKME Sun Expert SPF 50 PA+++ Ultra Matte Lotion - 100ml (IN) imported from ForeverYNG.",
+    "price": 500.0,
+    "image": "lakme_sun_expert_spf_50_pa_ultra_matte_lotion_100ml_in.jpg",
+    "stock": 11,
+    "slug": "lakme-sun-expert-spf-50-pa-ultra-matte-lotion-100ml-in"
+  },
+  {
+    "name": "Mamaearth Rice Water Combo",
+    "category_id": 6,
+    "description": "Mamaearth Rice Water Combo imported from ForeverYNG.",
+    "price": 1996.0,
+    "image": "mamaearth_rice_water_combo.jpg",
+    "stock": 12,
+    "slug": "mamaearth-rice-water-combo"
+  },
+  {
+    "name": "Buy Plum BodyLovin' Vanilla Caramello Eau De Parfum 50ml  and get Plum body lovin' vanilla caramello body lotion 90 ml For free",
+    "category_id": 4,
+    "description": "Buy Plum BodyLovin' Vanilla Caramello Eau De Parfum 50ml  and get Plum body lovin' vanilla caramello body lotion 90 ml For free imported from ForeverYNG.",
+    "price": 1223.0,
+    "image": "buy_plum_bodylovin_vanilla_caramello_eau_de_parfum_50ml_and_get_plum_body_lovin_.jpg",
+    "stock": 26,
+    "slug": "buy-plum-bodylovin-vanilla-caramello-eau-de-parfum-50ml-and-get-plum-body-lovin-vanilla-caramello-body-lotion-90-ml-for-free"
+  },
+  {
+    "name": "Buy Uv Doux Silicon Sunscreen Gel (100gm) and get a Uv Doux Face Cleanser FREE",
+    "category_id": 1,
+    "description": "Buy Uv Doux Silicon Sunscreen Gel (100gm) and get a Uv Doux Face Cleanser FREE imported from ForeverYNG.",
+    "price": 1903.0,
+    "image": "buy_uv_doux_silicon_sunscreen_gel_100gm_and_get_a_uv_doux_face_cleanser_free.jpg",
+    "stock": 16,
+    "slug": "buy-uv-doux-silicon-sunscreen-gel-100gm-and-get-a-uv-doux-face-cleanser-free"
+  },
+  {
+    "name": "SKIN1004 Centella Ampoule 30ml (Clearance)",
+    "category_id": 1,
+    "description": "SKIN1004 Centella Ampoule 30ml (Clearance) imported from ForeverYNG.",
+    "price": 1050.0,
+    "image": "skin1004_centella_ampoule_30ml_clearance.jpg",
+    "stock": 9,
+    "slug": "skin1004-centella-ampoule-30ml-clearance"
+  },
+  {
+    "name": "Beauty Of Joseon Glow Serum Propolis+ Niacinamide - 30ml (Clearance)",
+    "category_id": 1,
+    "description": "Beauty Of Joseon Glow Serum Propolis+ Niacinamide - 30ml (Clearance) imported from ForeverYNG.",
+    "price": 1400.0,
+    "image": "beauty_of_joseon_glow_serum_propolis_niacinamide_30ml_clearance.jpg",
+    "stock": 7,
+    "slug": "beauty-of-joseon-glow-serum-propolis-niacinamide-30ml-clearance"
+  },
+  {
+    "name": "Beauty Of Joseon Sun Serum Ginseng - 50ml (Clearance)",
+    "category_id": 1,
+    "description": "Beauty Of Joseon Sun Serum Ginseng - 50ml (Clearance) imported from ForeverYNG.",
+    "price": 1500.0,
+    "image": "beauty_of_joseon_sun_serum_ginseng_50ml_clearance.jpg",
+    "stock": 6,
+    "slug": "beauty-of-joseon-sun-serum-ginseng-50ml-clearance"
+  },
+  {
+    "name": "CeraVe Sunscreen Stick SPF 50  Clearance",
+    "category_id": 1,
+    "description": "CeraVe Sunscreen Stick SPF 50  Clearance imported from ForeverYNG.",
+    "price": 1225.0,
+    "image": "cerave_sunscreen_stick_spf_50_clearance.jpg",
+    "stock": 2,
+    "slug": "cerave-sunscreen-stick-spf-50-clearance"
+  },
+  {
+    "name": "Buy two Aqualogica Body Mist and Get One for Free (Cherry Blossom Bloom + Ocean Breeze = Sun Kissed Vanilla )",
+    "category_id": 4,
+    "description": "Buy two Aqualogica Body Mist and Get One for Free (Cherry Blossom Bloom + Ocean Breeze = Sun Kissed Vanilla ) imported from ForeverYNG.",
+    "price": 1598.0,
+    "image": "buy_two_aqualogica_body_mist_and_get_one_for_free_cherry_blossom_bloom_ocean_bre.jpg",
+    "stock": 0,
+    "slug": "buy-two-aqualogica-body-mist-and-get-one-for-free-cherry-blossom-bloom-ocean-breeze-sun-kissed-vanilla"
+  },
+  {
+    "name": "Re'equil Oil Control & Anti Acne Face Wash 200 ml (Clearance)",
+    "category_id": 1,
+    "description": "Re'equil Oil Control & Anti Acne Face Wash 200 ml (Clearance) imported from ForeverYNG.",
+    "price": 469.0,
+    "image": "re_equil_oil_control_anti_acne_face_wash_200_ml_clearance.jpg",
+    "stock": 2,
+    "slug": "reequil-oil-control-anti-acne-face-wash-200-ml-clearance"
+  },
+  {
+    "name": "Buy two Aqualogica Body Mist and Get One for Free (Cherry Blossom Bloom + Mid Night Bloom = Sun Kissed Vanilla )",
+    "category_id": 4,
+    "description": "Buy two Aqualogica Body Mist and Get One for Free (Cherry Blossom Bloom + Mid Night Bloom = Sun Kissed Vanilla ) imported from ForeverYNG.",
+    "price": 1598.0,
+    "image": "buy_two_aqualogica_body_mist_and_get_one_for_free_cherry_blossom_bloom_mid_night.jpg",
+    "stock": 3,
+    "slug": "buy-two-aqualogica-body-mist-and-get-one-for-free-cherry-blossom-bloom-mid-night-bloom-sun-kissed-vanilla"
+  },
+  {
+    "name": "Re'equil Pitstop Blue Niacinamide Serum 25ml (Clearance)",
+    "category_id": 1,
+    "description": "Re'equil Pitstop Blue Niacinamide Serum 25ml (Clearance) imported from ForeverYNG.",
+    "price": 839.0,
+    "image": "re_equil_pitstop_blue_niacinamide_serum_25ml_clearance.jpg",
+    "stock": 13,
+    "slug": "reequil-pitstop-blue-niacinamide-serum-25ml-clearance"
+  },
+  {
+    "name": "Re'equil Pore Refining 5% Niacinamide Serum 25ml (Clearance)",
+    "category_id": 1,
+    "description": "Re'equil Pore Refining 5% Niacinamide Serum 25ml (Clearance) imported from ForeverYNG.",
+    "price": 627.0,
+    "image": "re_equil_pore_refining_5_niacinamide_serum_25ml_clearance.jpg",
+    "stock": 6,
+    "slug": "reequil-pore-refining-5-niacinamide-serum-25ml-clearance"
+  },
+  {
+    "name": "Buy Plum BodyLovin' Oh So Pistachio Perfume 50ml  and Get Plum body lovin' vanilla caramello body lotion 90 ml For free",
+    "category_id": 4,
+    "description": "Buy Plum BodyLovin' Oh So Pistachio Perfume 50ml  and Get Plum body lovin' vanilla caramello body lotion 90 ml For free imported from ForeverYNG.",
+    "price": 1223.0,
+    "image": "buy_plum_bodylovin_oh_so_pistachio_perfume_50ml_and_get_plum_body_lovin_vanilla_.jpg",
+    "stock": 3,
+    "slug": "buy-plum-bodylovin-oh-so-pistachio-perfume-50ml-and-get-plum-body-lovin-vanilla-caramello-body-lotion-90-ml-for-free"
+  },
+  {
+    "name": "Re'equil Radiance Boosting Face Toner Vitamin C Face Toner",
+    "category_id": 1,
+    "description": "Re'equil Radiance Boosting Face Toner Vitamin C Face Toner imported from ForeverYNG.",
+    "price": 697.0,
+    "image": "re_equil_radiance_boosting_face_toner_vitamin_c_face_toner.jpg",
+    "stock": 5,
+    "slug": "reequil-radiance-boosting-face-toner-vitamin-c-face-toner"
+  },
+  {
+    "name": "Buy Plum BodyLovin' Vanilla Vibes Eau De Parfum 50ml and get Plum body lovin' vanilla caramello body lotion 90 ml For Free",
+    "category_id": 4,
+    "description": "Buy Plum BodyLovin' Vanilla Vibes Eau De Parfum 50ml and get Plum body lovin' vanilla caramello body lotion 90 ml For Free imported from ForeverYNG.",
+    "price": 1087.0,
+    "image": "buy_plum_bodylovin_vanilla_vibes_eau_de_parfum_50ml_and_get_plum_body_lovin_vani.jpg",
+    "stock": 10,
+    "slug": "buy-plum-bodylovin-vanilla-vibes-eau-de-parfum-50ml-and-get-plum-body-lovin-vanilla-caramello-body-lotion-90-ml-for-free"
+  },
+  {
+    "name": "Re'equil Skin Clarifying Serum (1% BHA Peptide Serum)(Clearance)",
+    "category_id": 1,
+    "description": "Re'equil Skin Clarifying Serum (1% BHA Peptide Serum)(Clearance) imported from ForeverYNG.",
+    "price": 697.0,
+    "image": "re_equil_skin_clarifying_serum_1_bha_peptide_serum_clearance.jpg",
+    "stock": 15,
+    "slug": "reequil-skin-clarifying-serum-1-bha-peptide-serumclearance"
+  },
+  {
+    "name": "Minimalist Light Fluid Sunscreen SPF 50 PA++++ 50ml",
+    "category_id": 1,
+    "description": "Minimalist Light Fluid Sunscreen SPF 50 PA++++ 50ml imported from ForeverYNG.",
+    "price": 759.0,
+    "image": "minimalist_light_fluid_sunscreen_spf_50_pa_50ml.jpg",
+    "stock": 20,
+    "slug": "minimalist-light-fluid-sunscreen-spf-50-pa-50ml"
+  },
+  {
+    "name": "Buy Combo Of UV Doux Silicone Sunscreen Gel - 50gm and Acmist Moisturizing Cream Gel - 100 gm and get Uv Doux Face Cleanser 125ml for free",
+    "category_id": 1,
+    "description": "Buy Combo Of UV Doux Silicone Sunscreen Gel - 50gm and Acmist Moisturizing Cream Gel - 100 gm and get Uv Doux Face Cleanser 125ml for free imported from ForeverYNG.",
+    "price": 2479.0,
+    "image": "buy_combo_of_uv_doux_silicone_sunscreen_gel_50gm_and_acmist_moisturizing_cream_g.jpg",
+    "stock": 3,
+    "slug": "buy-combo-of-uv-doux-silicone-sunscreen-gel-50gm-and-acmist-moisturizing-cream-gel-100-gm-and-get-uv-doux-face-cleanser-125ml-for-free"
+  },
+  {
+    "name": "Plum BodyLovin Vanilla Caramello Body Lotion With Cocoa Butter - 400ml",
+    "category_id": 5,
+    "description": "Plum BodyLovin Vanilla Caramello Body Lotion With Cocoa Butter - 400ml imported from ForeverYNG.",
+    "price": 608.0,
+    "image": "plum_bodylovin_vanilla_caramello_body_lotion_with_cocoa_butter_400ml.jpg",
+    "stock": 2,
+    "slug": "plum-bodylovin-vanilla-caramello-body-lotion-with-cocoa-butter-400ml"
+  },
+  {
+    "name": "Derma Co. Ceramide + HA Intense Moisturizer - 50gm",
+    "category_id": 1,
+    "description": "Derma Co. Ceramide + HA Intense Moisturizer - 50gm imported from ForeverYNG.",
+    "price": 515.0,
+    "image": "derma_co_ceramide_ha_intense_moisturizer_50gm.jpg",
+    "stock": 4,
+    "slug": "derma-co-ceramide-ha-intense-moisturizer-50gm"
+  },
+  {
+    "name": "Dr.sheth's Kesar & Kojic Acid Underarm Roll On - 50ml",
+    "category_id": 1,
+    "description": "Dr.sheth's Kesar & Kojic Acid Underarm Roll On - 50ml imported from ForeverYNG.",
+    "price": 575.0,
+    "image": "dr_sheth_s_kesar_kojic_acid_underarm_roll_on_50ml.jpg",
+    "stock": 4,
+    "slug": "drsheths-kesar-kojic-acid-underarm-roll-on-50ml"
+  },
+  {
+    "name": "Bare Anatomy Ultra-Smoothing Shampoo & Hair Mask Travel Pack | Improves Hair Smoothness | Deep Conditioning & Frizz Control for All Hair Types | Suitable for Men & Women | 40ml each",
+    "category_id": 1,
+    "description": "Bare Anatomy Ultra-Smoothing Shampoo & Hair Mask Travel Pack | Improves Hair Smoothness | Deep Conditioning & Frizz Control for All Hair Types | Suitable for Men & Women | 40ml each imported from ForeverYNG.",
+    "price": 367.0,
+    "image": "bare_anatomy_ultra_smoothing_shampoo_hair_mask_travel_pack_improves_hair_smoothn.jpg",
+    "stock": 10,
+    "slug": "bare-anatomy-ultra-smoothing-shampoo-hair-mask-travel-pack-improves-hair-smoothness-deep-conditioning-frizz-control-for-all-hair-types-suitable-for-men-women-40ml-each"
+  },
+  {
+    "name": "Buy1 Get 1 Free Plum body lovin' vanilla caramello body lotion 90 ml",
+    "category_id": 5,
+    "description": "Buy1 Get 1 Free Plum body lovin' vanilla caramello body lotion 90 ml imported from ForeverYNG.",
+    "price": 302.0,
+    "image": "buy1_get_1_free_plum_body_lovin_vanilla_caramello_body_lotion_90_ml.jpg",
+    "stock": 154,
+    "slug": "buy1-get-1-free-plum-body-lovin-vanilla-caramello-body-lotion-90-ml"
+  },
+  {
+    "name": "Bare Anatomy Anti-Dandruff Shampoo & Conditioner Travel kit | Up to 100% Dandruff Control Reduces Dryness & Frizz | For All Hair Types | 100ml + 100gm",
+    "category_id": 3,
+    "description": "Bare Anatomy Anti-Dandruff Shampoo & Conditioner Travel kit | Up to 100% Dandruff Control Reduces Dryness & Frizz | For All Hair Types | 100ml + 100gm imported from ForeverYNG.",
+    "price": 795.0,
+    "image": "bare_anatomy_anti_dandruff_shampoo_conditioner_travel_kit_up_to_100_dandruff_con.jpg",
+    "stock": 6,
+    "slug": "bare-anatomy-anti-dandruff-shampoo-conditioner-travel-kit-up-to-100-dandruff-control-reduces-dryness-frizz-for-all-hair-types-100ml-100gm"
+  },
+  {
+    "name": "Mamaearth Rice Water Dewy Face Toner With Rice Water & 4% Niacinamide (150ml)",
+    "category_id": 1,
+    "description": "Mamaearth Rice Water Dewy Face Toner With Rice Water & 4% Niacinamide (150ml) imported from ForeverYNG.",
+    "price": 618.0,
+    "image": "mamaearth_rice_water_dewy_face_toner_with_rice_water_4_niacinamide_150ml.jpg",
+    "stock": 121,
+    "slug": "mamaearth-rice-water-dewy-face-toner-with-rice-water-4-niacinamide-150ml"
+  },
+  {
+    "name": "Bare Anatomy Anti-Hair Fall Shampoo & Conditioner Travel Kit | Provides 5X Hair Fall Control | Adenosine, Redensyl, Rosemary & Peptides | Reduces Hair Fall | For All Hair Types | 100ml + 100g",
+    "category_id": 3,
+    "description": "Bare Anatomy Anti-Hair Fall Shampoo & Conditioner Travel Kit | Provides 5X Hair Fall Control | Adenosine, Redensyl, Rosemary & Peptides | Reduces Hair Fall | For All Hair Types | 100ml + 100g imported from ForeverYNG.",
+    "price": 795.0,
+    "image": "bare_anatomy_anti_hair_fall_shampoo_conditioner_travel_kit_provides_5x_hair_fall.jpg",
+    "stock": 6,
+    "slug": "bare-anatomy-anti-hair-fall-shampoo-conditioner-travel-kit-provides-5x-hair-fall-control-adenosine-redensyl-rosemary-peptides-reduces-hair-fall-for-all-hair-types-100ml-100g"
+  },
+  {
+    "name": "Vaseline Gluta-Hya Dewy Radiance Lotion for Face & Body",
+    "category_id": 5,
+    "description": "Vaseline Gluta-Hya Dewy Radiance Lotion for Face & Body imported from ForeverYNG.",
+    "price": 428.0,
+    "image": "vaseline_gluta_hya_dewy_radiance_lotion_for_face_body.jpg",
+    "stock": 35,
+    "slug": "vaseline-gluta-hya-dewy-radiance-lotion-for-face-body"
+  },
+  {
+    "name": "Minimalist Spf 30 Body Lotion 150gm",
+    "category_id": 1,
+    "description": "Minimalist Spf 30 Body Lotion 150gm imported from ForeverYNG.",
+    "price": 759.0,
+    "image": "minimalist_spf_30_body_lotion_150gm.jpg",
+    "stock": 9,
+    "slug": "minimalist-spf-30-body-lotion-150gm"
+  },
+  {
+    "name": "JM solution Honey Luminous Royal Propolis Mask (Per sheet) Oct-25",
+    "category_id": 1,
+    "description": "JM solution Honey Luminous Royal Propolis Mask (Per sheet) Oct-25 imported from ForeverYNG.",
+    "price": 150.0,
+    "image": "jm_solution_honey_luminous_royal_propolis_mask_per_sheet_oct_25.jpg",
+    "stock": 12,
+    "slug": "jm-solution-honey-luminous-royal-propolis-mask-per-sheet-oct-25"
+  },
+  {
+    "name": "JM solution Water Luminous Nmn Mask Premium 5 Sheet per sheet Sep-26",
+    "category_id": 1,
+    "description": "JM solution Water Luminous Nmn Mask Premium 5 Sheet per sheet Sep-26 imported from ForeverYNG.",
+    "price": 150.0,
+    "image": "jm_solution_water_luminous_nmn_mask_premium_5_sheet_per_sheet_sep_26.jpg",
+    "stock": 16,
+    "slug": "jm-solution-water-luminous-nmn-mask-premium-5-sheet-per-sheet-sep-26"
+  },
+  {
+    "name": "JM solution Water Luminous S.O.S Ringer Mask Premium 1 sheet Aug-26",
+    "category_id": 1,
+    "description": "JM solution Water Luminous S.O.S Ringer Mask Premium 1 sheet Aug-26 imported from ForeverYNG.",
+    "price": 150.0,
+    "image": "jm_solution_water_luminous_s_o_s_ringer_mask_premium_1_sheet_aug_26.jpg",
+    "stock": 17,
+    "slug": "jm-solution-water-luminous-sos-ringer-mask-premium-1-sheet-aug-26"
+  },
+  {
+    "name": "Bare Anatomy Ultra Smoothing Hair Serum -50ml (Bb) (01/25)",
+    "category_id": 1,
+    "description": "Bare Anatomy Ultra Smoothing Hair Serum -50ml (Bb) (01/25) imported from ForeverYNG.",
+    "price": 608.0,
+    "image": "bare_anatomy_ultra_smoothing_hair_serum_50ml_bb_01_25.jpg",
+    "stock": 2,
+    "slug": "bare-anatomy-ultra-smoothing-hair-serum-50ml-bb-0125"
+  },
+  {
+    "name": "DUCARE CLASSIC GREEN 13 in1 Makeup Brushes Set",
+    "category_id": 6,
+    "description": "DUCARE CLASSIC GREEN 13 in1 Makeup Brushes Set imported from ForeverYNG.",
+    "price": 3200.0,
+    "image": "ducare_classic_green_13_in1_makeup_brushes_set.jpg",
+    "stock": 8,
+    "slug": "ducare-classic-green-13-in1-makeup-brushes-set"
+  },
+  {
+    "name": "Melano CC Vitamin C Facial Mask (Single Sheet) - For Radiant and Glowing Skin",
+    "category_id": 1,
+    "description": "Melano CC Vitamin C Facial Mask (Single Sheet) - For Radiant and Glowing Skin imported from ForeverYNG.",
+    "price": 196.0,
+    "image": "melano_cc_vitamin_c_facial_mask_single_sheet_for_radiant_and_glowing_skin.jpg",
+    "stock": 9,
+    "slug": "melano-cc-vitamin-c-facial-mask-single-sheet-for-radiant-and-glowing-skin"
+  },
+  {
+    "name": "Buy 3 Get 1 free Star Struck Mini BFF Lipstick | 1.6gms\t(Blush Mauve, Bare, Pink Lady, Glam)",
+    "category_id": 2,
+    "description": "Buy 3 Get 1 free Star Struck Mini BFF Lipstick | 1.6gms\t(Blush Mauve, Bare, Pink Lady, Glam) imported from ForeverYNG.",
+    "price": 1170.0,
+    "image": "buy_3_get_1_free_star_struck_mini_bff_lipstick_1_6gms_blush_mauve_bare_pink_lady.jpg",
+    "stock": 0,
+    "slug": "buy-3-get-1-free-star-struck-mini-bff-lipstick-16gms-blush-mauve-bare-pink-lady-glam"
+  },
+  {
+    "name": "Anua Heartleaf 77 Soothing Toner - 250ml",
+    "category_id": 1,
+    "description": "Anua Heartleaf 77 Soothing Toner - 250ml imported from ForeverYNG.",
+    "price": 1500.0,
+    "image": "anua_heartleaf_77_soothing_toner_250ml.jpg",
+    "stock": 0,
+    "slug": "anua-heartleaf-77-soothing-toner-250ml"
+  },
+  {
+    "name": "I'm From Rice Toner 150ml",
+    "category_id": 1,
+    "description": "I'm From Rice Toner 150ml imported from ForeverYNG.",
+    "price": 2925.0,
+    "image": "i_m_from_rice_toner_150ml.jpg",
+    "stock": 5,
+    "slug": "im-from-rice-toner-150ml"
+  },
+  {
+    "name": "The Ordinary Hyaluronic Acid 2% + B5 Face Serum 30ml",
+    "category_id": 1,
+    "description": "The Ordinary Hyaluronic Acid 2% + B5 Face Serum 30ml imported from ForeverYNG.",
+    "price": 1870.0,
+    "image": "the_ordinary_hyaluronic_acid_2_b5_face_serum_30ml.jpg",
+    "stock": 20,
+    "slug": "the-ordinary-hyaluronic-acid-2-b5-face-serum-30ml"
+  },
+  {
+    "name": "Buy 2 The Derma Co. 1% Hyaluronic Sunscreen Aqua Gel - 80gm and get Derma Co 10% Niacinamide Serum - 10ml For FREEE",
+    "category_id": 1,
+    "description": "Buy 2 The Derma Co. 1% Hyaluronic Sunscreen Aqua Gel - 80gm and get Derma Co 10% Niacinamide Serum - 10ml For FREEE imported from ForeverYNG.",
+    "price": 1933.0,
+    "image": "buy_2_the_derma_co_1_hyaluronic_sunscreen_aqua_gel_80gm_and_get_derma_co_10_niac.jpg",
+    "stock": 1,
+    "slug": "buy-2-the-derma-co-1-hyaluronic-sunscreen-aqua-gel-80gm-and-get-derma-co-10-niacinamide-serum-10ml-for-freee"
+  },
+  {
+    "name": "Essence I Love Extreme Crazy Volume Mascara 12ml (2.1)",
+    "category_id": 2,
+    "description": "Essence I Love Extreme Crazy Volume Mascara 12ml (2.1) imported from ForeverYNG.",
+    "price": 882.0,
+    "image": "essence_i_love_extreme_crazy_volume_mascara_12ml_2_1.jpg",
+    "stock": 0,
+    "slug": "essence-i-love-extreme-crazy-volume-mascara-12ml-21"
+  },
+  {
+    "name": "SKIN DEVA 20% VITAMIN C+ E + FERULIC ACID SERUM 30ml (2.1)",
+    "category_id": 1,
+    "description": "SKIN DEVA 20% VITAMIN C+ E + FERULIC ACID SERUM 30ml (2.1) imported from ForeverYNG.",
+    "price": 2850.0,
+    "image": "skin_deva_20_vitamin_c_e_ferulic_acid_serum_30ml_2_1.jpg",
+    "stock": 5,
+    "slug": "skin-deva-20-vitamin-c-e-ferulic-acid-serum-30ml-21"
+  },
+  {
+    "name": "Essence | I Love Extreme Volume Mascara Waterproof 12ml (2.1)",
+    "category_id": 2,
+    "description": "Essence | I Love Extreme Volume Mascara Waterproof 12ml (2.1) imported from ForeverYNG.",
+    "price": 960.0,
+    "image": "essence_i_love_extreme_volume_mascara_waterproof_12ml_2_1.jpg",
+    "stock": 15,
+    "slug": "essence-i-love-extreme-volume-mascara-waterproof-12ml-21"
+  },
+  {
+    "name": "Batiste Dry Shampoo Tropical - 200ml",
+    "category_id": 3,
+    "description": "Batiste Dry Shampoo Tropical - 200ml imported from ForeverYNG.",
+    "price": 499.0,
+    "image": "batiste_dry_shampoo_tropical_200ml.jpg",
+    "stock": 0,
+    "slug": "batiste-dry-shampoo-tropical-200ml"
+  },
+  {
+    "name": "ARM & HAMMER Deodorant Ultramax Unscented, 73gm",
+    "category_id": 1,
+    "description": "ARM & HAMMER Deodorant Ultramax Unscented, 73gm imported from ForeverYNG.",
+    "price": 602.0,
+    "image": "arm_hammer_deodorant_ultramax_unscented_73gm.jpg",
+    "stock": 9,
+    "slug": "arm-hammer-deodorant-ultramax-unscented-73gm"
+  },
+  {
+    "name": "FURR By Pee Safe Acne Relief Patches (30 patches)",
+    "category_id": 1,
+    "description": "FURR By Pee Safe Acne Relief Patches (30 patches) imported from ForeverYNG.",
+    "price": 268.0,
+    "image": "furr_by_pee_safe_acne_relief_patches_30_patches.jpg",
+    "stock": 10,
+    "slug": "furr-by-pee-safe-acne-relief-patches-30-patches"
+  },
+  {
+    "name": "FURR Scalp Massager | Shampoo & Conditioner Massager | Exfoliating with scalp care | Soft Silicone Bristles | Reduces Dandruff | Improves Blood Circulation | 1 N",
+    "category_id": 3,
+    "description": "FURR Scalp Massager | Shampoo & Conditioner Massager | Exfoliating with scalp care | Soft Silicone Bristles | Reduces Dandruff | Improves Blood Circulation | 1 N imported from ForeverYNG.",
+    "price": 223.0,
+    "image": "furr_scalp_massager_shampoo_conditioner_massager_exfoliating_with_scalp_care_sof.jpg",
+    "stock": 11,
+    "slug": "furr-scalp-massager-shampoo-conditioner-massager-exfoliating-with-scalp-care-soft-silicone-bristles-reduces-dandruff-improves-blood-circulation-1-n"
+  },
+  {
+    "name": "Batiste Dry Shampoo 200ml - Blush",
+    "category_id": 2,
+    "description": "Batiste Dry Shampoo 200ml - Blush imported from ForeverYNG.",
+    "price": 499.0,
+    "image": "batiste_dry_shampoo_200ml_blush.jpg",
+    "stock": 2,
+    "slug": "batiste-dry-shampoo-200ml-blush"
+  },
+  {
+    "name": "ARM & HAMMER Ultramax Cool Blast Antiperspirant And Deodorant ,73gm",
+    "category_id": 1,
+    "description": "ARM & HAMMER Ultramax Cool Blast Antiperspirant And Deodorant ,73gm imported from ForeverYNG.",
+    "price": 602.0,
+    "image": "arm_hammer_ultramax_cool_blast_antiperspirant_and_deodorant_73gm.jpg",
+    "stock": 8,
+    "slug": "arm-hammer-ultramax-cool-blast-antiperspirant-and-deodorant-73gm"
+  },
+  {
+    "name": "ARM & HAMMER Ultra Max Powder Fresh Antiperspirant Deodorant - 73gm",
+    "category_id": 2,
+    "description": "ARM & HAMMER Ultra Max Powder Fresh Antiperspirant Deodorant - 73gm imported from ForeverYNG.",
+    "price": 602.0,
+    "image": "arm_hammer_ultra_max_powder_fresh_antiperspirant_deodorant_73gm.jpg",
+    "stock": 4,
+    "slug": "arm-hammer-ultra-max-powder-fresh-antiperspirant-deodorant-73gm"
+  },
+  {
+    "name": "Chemist At Play Acne Control Serum 2% Salicylic Acid Serum with Lactic Acid for Face - 30 ml (Bb) (02/25)",
+    "category_id": 1,
+    "description": "Chemist At Play Acne Control Serum 2% Salicylic Acid Serum with Lactic Acid for Face - 30 ml (Bb) (02/25) imported from ForeverYNG.",
+    "price": 767.0,
+    "image": "chemist_at_play_acne_control_serum_2_salicylic_acid_serum_with_lactic_acid_for_f.jpg",
+    "stock": 2,
+    "slug": "chemist-at-play-acne-control-serum-2-salicylic-acid-serum-with-lactic-acid-for-face-30-ml-bb-0225"
+  },
+  {
+    "name": "Plum E-Luminence Simply Supple Cleansing Balm - 90gm + Plum E-luminence Deep Moisturizing Creme, 50ml",
+    "category_id": 1,
+    "description": "Plum E-Luminence Simply Supple Cleansing Balm - 90gm + Plum E-luminence Deep Moisturizing Creme, 50ml imported from ForeverYNG.",
+    "price": 1597.0,
+    "image": "plum_e_luminence_simply_supple_cleansing_balm_90gm_plum_e_luminence_deep_moistur.jpg",
+    "stock": 6,
+    "slug": "plum-e-luminence-simply-supple-cleansing-balm-90gm-plum-e-luminence-deep-moisturizing-creme-50ml"
+  },
+  {
+    "name": "Chemist At Play 5% AHAs Under Arm Roll On - Aqua Fragrance - 40ML",
+    "category_id": 4,
+    "description": "Chemist At Play 5% AHAs Under Arm Roll On - Aqua Fragrance - 40ML imported from ForeverYNG.",
+    "price": 574.0,
+    "image": "chemist_at_play_5_ahas_under_arm_roll_on_aqua_fragrance_40ml.jpg",
+    "stock": 11,
+    "slug": "chemist-at-play-5-ahas-under-arm-roll-on-aqua-fragrance-40ml"
+  },
+  {
+    "name": "Aqualogica Refresh+ Cherry Blossom Bloom Perfume Body Mist with Zemea and Hyaluronic Acid 150 ml",
+    "category_id": 4,
+    "description": "Aqualogica Refresh+ Cherry Blossom Bloom Perfume Body Mist with Zemea and Hyaluronic Acid 150 ml imported from ForeverYNG.",
+    "price": 719.0,
+    "image": "aqualogica_refresh_cherry_blossom_bloom_perfume_body_mist_with_zemea_and_hyaluro.jpg",
+    "stock": 36,
+    "slug": "aqualogica-refresh-cherry-blossom-bloom-perfume-body-mist-with-zemea-and-hyaluronic-acid-150-ml"
+  },
+  {
+    "name": "Minimalist 2% Salicylic Acid Serum - 30ml",
+    "category_id": 1,
+    "description": "Minimalist 2% Salicylic Acid Serum - 30ml imported from ForeverYNG.",
+    "price": 837.0,
+    "image": "minimalist_2_salicylic_acid_serum_30ml.jpg",
+    "stock": 1,
+    "slug": "minimalist-2-salicylic-acid-serum-30ml"
+  },
+  {
+    "name": "Aqualogica Refresh + On The Go perfume Body Mist Set of 3",
+    "category_id": 4,
+    "description": "Aqualogica Refresh + On The Go perfume Body Mist Set of 3 imported from ForeverYNG.",
+    "price": 862.0,
+    "image": "aqualogica_refresh_on_the_go_perfume_body_mist_set_of_3.jpg",
+    "stock": 56,
+    "slug": "aqualogica-refresh-on-the-go-perfume-body-mist-set-of-3"
+  },
+  {
+    "name": "Plum BodyLovin' Vanilla Vibes Body Mist",
+    "category_id": 4,
+    "description": "Plum BodyLovin' Vanilla Vibes Body Mist imported from ForeverYNG.",
+    "price": 556.0,
+    "image": "plum_bodylovin_vanilla_vibes_body_mist.jpg",
+    "stock": 9,
+    "slug": "plum-bodylovin-vanilla-vibes-body-mist"
+  },
+  {
+    "name": "Bare Anatomy Advanced Hair Growth Serum - 30ml",
+    "category_id": 1,
+    "description": "Bare Anatomy Advanced Hair Growth Serum - 30ml imported from ForeverYNG.",
+    "price": 1223.0,
+    "image": "bare_anatomy_advanced_hair_growth_serum_30ml.jpg",
+    "stock": 14,
+    "slug": "bare-anatomy-advanced-hair-growth-serum-30ml"
+  },
+  {
+    "name": "Moonwake Rosemary Hair Oil with Rosemary For Long, Luscious, Strong & Shiny Hair",
+    "category_id": 3,
+    "description": "Moonwake Rosemary Hair Oil with Rosemary For Long, Luscious, Strong & Shiny Hair imported from ForeverYNG.",
+    "price": 750.0,
+    "image": "moonwake_rosemary_hair_oil_with_rosemary_for_long_luscious_strong_shiny_hair.jpg",
+    "stock": 4,
+    "slug": "moonwake-rosemary-hair-oil-with-rosemary-for-long-luscious-strong-shiny-hair"
+  },
+  {
+    "name": "Derma Co. 2% Salicylic Acid Serum - 30ml",
+    "category_id": 1,
+    "description": "Derma Co. 2% Salicylic Acid Serum - 30ml imported from ForeverYNG.",
+    "price": 735.0,
+    "image": "derma_co_2_salicylic_acid_serum_30ml.jpg",
+    "stock": 21,
+    "slug": "derma-co-2-salicylic-acid-serum-30ml"
+  },
+  {
+    "name": "Aqualogica Radiance+ Dewy Gel Sunscreen - 50g | SPF 50+ PA++++| New-age Filters | Anti Pollution Factor| Lightweight | For Men & Women",
+    "category_id": 1,
+    "description": "Aqualogica Radiance+ Dewy Gel Sunscreen - 50g | SPF 50+ PA++++| New-age Filters | Anti Pollution Factor| Lightweight | For Men & Women imported from ForeverYNG.",
+    "price": 647.0,
+    "image": "aqualogica_radiance_dewy_gel_sunscreen_50g_spf_50_pa_new_age_filters_anti_pollut.jpg",
+    "stock": 18,
+    "slug": "aqualogica-radiance-dewy-gel-sunscreen-50g-spf-50-pa-new-age-filters-anti-pollution-factor-lightweight-for-men-women"
+  },
+  {
+    "name": "Mamaearth Oil-Free Face Moisturizer for Acne-Prone Skin - 80ml",
+    "category_id": 1,
+    "description": "Mamaearth Oil-Free Face Moisturizer for Acne-Prone Skin - 80ml imported from ForeverYNG.",
+    "price": 469.0,
+    "image": "mamaearth_oil_free_face_moisturizer_for_acne_prone_skin_80ml.jpg",
+    "stock": 13,
+    "slug": "mamaearth-oil-free-face-moisturizer-for-acne-prone-skin-80ml"
+  },
+  {
+    "name": "Plum Mandarin & Vitamin C Serum",
+    "category_id": 1,
+    "description": "Plum Mandarin & Vitamin C Serum imported from ForeverYNG.",
+    "price": 1113.0,
+    "image": "plum_mandarin_vitamin_c_serum.jpg",
+    "stock": 8,
+    "slug": "plum-mandarin-vitamin-c-serum"
+  },
+  {
+    "name": "Aqualogica Glow+ Dewy Sunscreen - 50gm",
+    "category_id": 1,
+    "description": "Aqualogica Glow+ Dewy Sunscreen - 50gm imported from ForeverYNG.",
+    "price": 646.0,
+    "image": "aqualogica_glow_dewy_sunscreen_50gm.jpg",
+    "stock": 13,
+    "slug": "aqualogica-glow-dewy-sunscreen-50gm"
+  },
+  {
+    "name": "Derma Co 10% Vitamin C Face Serum",
+    "category_id": 1,
+    "description": "Derma Co 10% Vitamin C Face Serum imported from ForeverYNG.",
+    "price": 514.0,
+    "image": "derma_co_10_vitamin_c_face_serum.jpg",
+    "stock": 9,
+    "slug": "derma-co-10-vitamin-c-face-serum"
+  },
+  {
+    "name": "The Derma Co. 1% Hyaluronic Quick-Absorbing Sunscreen Spray SPF 50 PA+++ - 100ml",
+    "category_id": 1,
+    "description": "The Derma Co. 1% Hyaluronic Quick-Absorbing Sunscreen Spray SPF 50 PA+++ - 100ml imported from ForeverYNG.",
+    "price": 1029.0,
+    "image": "the_derma_co_1_hyaluronic_quick_absorbing_sunscreen_spray_spf_50_pa_100ml.jpg",
+    "stock": 17,
+    "slug": "the-derma-co-1-hyaluronic-quick-absorbing-sunscreen-spray-spf-50-pa-100ml"
+  },
+  {
+    "name": "Minimalist 2% Salicylic Acid + LHA cleanser - 100ml",
+    "category_id": 1,
+    "description": "Minimalist 2% Salicylic Acid + LHA cleanser - 100ml imported from ForeverYNG.",
+    "price": 457.0,
+    "image": "minimalist_2_salicylic_acid_lha_cleanser_100ml.jpg",
+    "stock": 15,
+    "slug": "minimalist-2-salicylic-acid-lha-cleanser-100ml"
+  },
+  {
+    "name": "Plum 3% Niacinamide & Rice Water SPF 50 Sheer-Tinted Sunscreen",
+    "category_id": 1,
+    "description": "Plum 3% Niacinamide & Rice Water SPF 50 Sheer-Tinted Sunscreen imported from ForeverYNG.",
+    "price": 702.0,
+    "image": "plum_3_niacinamide_rice_water_spf_50_sheer_tinted_sunscreen.jpg",
+    "stock": 9,
+    "slug": "plum-3-niacinamide-rice-water-spf-50-sheer-tinted-sunscreen"
+  },
+  {
+    "name": "Combo Of COSRX Advance Snail 96 Mucin Power Essence and Advance Snail 92 All in One",
+    "category_id": 6,
+    "description": "Combo Of COSRX Advance Snail 96 Mucin Power Essence and Advance Snail 92 All in One imported from ForeverYNG.",
+    "price": 4720.0,
+    "image": "combo_of_cosrx_advance_snail_96_mucin_power_essence_and_advance_snail_92_all_in_.jpg",
+    "stock": 4,
+    "slug": "combo-of-cosrx-advance-snail-96-mucin-power-essence-and-advance-snail-92-all-in-one"
+  },
+  {
+    "name": "Derma Co 1% Salicylic Acid Gel Face Wash with Salicylic Acid & Witch Hazel",
+    "category_id": 1,
+    "description": "Derma Co 1% Salicylic Acid Gel Face Wash with Salicylic Acid & Witch Hazel imported from ForeverYNG.",
+    "price": 442.0,
+    "image": "derma_co_1_salicylic_acid_gel_face_wash_with_salicylic_acid_witch_hazel.jpg",
+    "stock": 21,
+    "slug": "derma-co-1-salicylic-acid-gel-face-wash-with-salicylic-acid-witch-hazel"
+  },
+  {
+    "name": "Acmist Moisturizing Cream Gel",
+    "category_id": 1,
+    "description": "Acmist Moisturizing Cream Gel imported from ForeverYNG.",
+    "price": 1073.0,
+    "image": "acmist_moisturizing_cream_gel.jpg",
+    "stock": 18,
+    "slug": "acmist-moisturizing-cream-gel"
+  },
+  {
+    "name": "Mamaearth Rice Face Wash - 100ml",
+    "category_id": 1,
+    "description": "Mamaearth Rice Face Wash - 100ml imported from ForeverYNG.",
+    "price": 397.0,
+    "image": "mamaearth_rice_face_wash_100ml.jpg",
+    "stock": 52,
+    "slug": "mamaearth-rice-face-wash-100ml"
+  },
+  {
+    "name": "Chemist at Play Exfoliating Body Wash with Ceramides | For Rough & Bumpy Skin | 236 ml",
+    "category_id": 4,
+    "description": "Chemist at Play Exfoliating Body Wash with Ceramides | For Rough & Bumpy Skin | 236 ml imported from ForeverYNG.",
+    "price": 575.0,
+    "image": "chemist_at_play_exfoliating_body_wash_with_ceramides_for_rough_bumpy_skin_236_ml.jpg",
+    "stock": 20,
+    "slug": "chemist-at-play-exfoliating-body-wash-with-ceramides-for-rough-bumpy-skin-236-ml"
+  },
+  {
+    "name": "UV Doux SPF 50 Tinted Mineral Sunscreen Gel | 100% Physical Reef-Safe Protection with Zinc Oxide & Titanium Dioxide | Matte Finish, No White Cast | Safe for Kids | All Skin Types 50g",
+    "category_id": 1,
+    "description": "UV Doux SPF 50 Tinted Mineral Sunscreen Gel | 100% Physical Reef-Safe Protection with Zinc Oxide & Titanium Dioxide | Matte Finish, No White Cast | Safe for Kids | All Skin Types 50g imported from ForeverYNG.",
+    "price": 1366.0,
+    "image": "uv_doux_spf_50_tinted_mineral_sunscreen_gel_100_physical_reef_safe_protection_wi.jpg",
+    "stock": 50,
+    "slug": "uv-doux-spf-50-tinted-mineral-sunscreen-gel-100-physical-reef-safe-protection-with-zinc-oxide-titanium-dioxide-matte-finish-no-white-cast-safe-for-kids-all-skin-types-50g"
+  },
+  {
+    "name": "Bare Anatomy Anti Dandruff Shampoo - 250ml",
+    "category_id": 3,
+    "description": "Bare Anatomy Anti Dandruff Shampoo - 250ml imported from ForeverYNG.",
+    "price": 785.0,
+    "image": "bare_anatomy_anti_dandruff_shampoo_250ml.jpg",
+    "stock": 15,
+    "slug": "bare-anatomy-anti-dandruff-shampoo-250ml"
+  },
+  {
+    "name": "UV Doux SPF 50 PA+++ Lightweight Sunscreen Gel – No White Cast, Water Resistant & Non-Comedogenic | Broad Spectrum Protection for Face & Body",
+    "category_id": 1,
+    "description": "UV Doux SPF 50 PA+++ Lightweight Sunscreen Gel – No White Cast, Water Resistant & Non-Comedogenic | Broad Spectrum Protection for Face & Body imported from ForeverYNG.",
+    "price": 2015.0,
+    "image": "uv_doux_spf_50_pa_lightweight_sunscreen_gel_no_white_cast_water_resistant_non_co.jpg",
+    "stock": 13,
+    "slug": "uv-doux-spf-50-pa-lightweight-sunscreen-gel-no-white-cast-water-resistant-non-comedogenic-broad-spectrum-protection-for-face-body"
+  },
+  {
+    "name": "Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+ Pa++++ - 02 Warm Ivory",
+    "category_id": 1,
+    "description": "Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+ Pa++++ - 02 Warm Ivory imported from ForeverYNG.",
+    "price": 790.0,
+    "image": "dot_key_strawberry_dew_tinted_sunscreen_spf_50_pa_02_warm_ivory.jpg",
+    "stock": 0,
+    "slug": "dot-key-strawberry-dew-tinted-sunscreen-spf-50-pa-02-warm-ivory"
+  },
+  {
+    "name": "Minimalist 10% Vitamin B5 Gel Face Moisturizer - 50gm",
+    "category_id": 1,
+    "description": "Minimalist 10% Vitamin B5 Gel Face Moisturizer - 50gm imported from ForeverYNG.",
+    "price": 533.0,
+    "image": "minimalist_10_vitamin_b5_gel_face_moisturizer_50gm.jpg",
+    "stock": 22,
+    "slug": "minimalist-10-vitamin-b5-gel-face-moisturizer-50gm"
+  }
+]
